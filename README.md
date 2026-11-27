@@ -10,6 +10,7 @@
 |-------|------|------|
 | GitHub Trending Report | `github-trending-report/` | 生成 GitHub Trending 中文趋势报告，支持日报、周报、月报，并可发布到微信公众号草稿箱。 |
 | WeChat Publisher | `wechat-publisher/` | 将话题、资料或 Markdown 整理成微信公众号文章，支持写作改写、配图、微信 HTML 排版、AI 味自检、草稿箱发布和贴图 newspic。 |
+| Vibe Coding Cleanup | `vibe-coding-cleanup/` | 在多轮开发后整理代码结构与项目文档，清理死代码、重复逻辑及过时或矛盾的说明，并按改动范围验证。 |
 
 ## Skill 使用说明
 
@@ -227,12 +228,14 @@ skill-workshop/
 │   ├── references/
 │   ├── scripts/
 │   └── assets/
-└── wechat-publisher/
-    ├── SKILL.md
-    ├── config.yaml.example
-    ├── references/
-    ├── scripts/
-    └── assets/
+├── wechat-publisher/
+│   ├── SKILL.md
+│   ├── config.yaml.example
+│   ├── references/
+│   ├── scripts/
+│   └── assets/
+└── vibe-coding-cleanup/
+    └── SKILL.md
 ```
 
 如果后续 skill 数量变多，可以迁移成 `skills/` 目录：
